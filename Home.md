@@ -6,11 +6,11 @@ El objetivo de nuestro proyecto...
 ### Criterios de Éxito
 Los criterios principales son...
 
-## Actores Relevantes
+## 
 Los principales actores...
 
-## Diagrama de Contexto
-* [Diagrama de Contexto](Diagrama-de-Contexto)
+## Actores Relevantes y Diagrama de Contexto
+* [Actores Relevantes y Diagrama de Contexto](Actores-Relevantes-y-Diagrama-de-Contexto)
 
 ## Modelo de Dominio
 * [Modelo de Dominio](Modelo-de-Dominio)
