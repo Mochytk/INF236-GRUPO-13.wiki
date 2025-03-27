@@ -1,4 +1,4 @@
-### Objetivos
+## Objetivos
 El objetivo de nuestro proyecto...
-### Criterios de Éxito
+## Criterios de Éxito
 Los criterios principales son...
