@@ -1,7 +1,7 @@
 # Wiki Grupo 13
 Los elementos trabajados son los siguientes:
-## Objetivos y criterios de éxito
-* 
+## Objetivos y Criterios de Éxito
+* [Objetivos y Criterios de Éxito](Objetivos-y-Criterios-de-Éxito)
 
 ## Actores Relevantes y Diagrama de Contexto
 * [Actores Relevantes y Diagrama de Contexto](Actores-Relevantes-y-Diagrama-de-Contexto)
