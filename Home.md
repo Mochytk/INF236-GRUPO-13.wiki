@@ -1,1 +1,3 @@
-Welcome to the INF236-GRUPO-13 wiki!
+# Wiki Grupo 13
+Los elementos trabajados son los siguientes:
+
