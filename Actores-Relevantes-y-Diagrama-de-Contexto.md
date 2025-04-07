@@ -6,4 +6,4 @@
 
 ## Diagrama de Contexto:
 
-*Aquí irá el Diagrama de Contexto cuando esté listo*
+![Diagrama de Contexto](https://github.com/user-attachments/assets/0ac82c18-9fef-4c48-9bf1-e7b6fb294fb9)
