@@ -1,5 +1,5 @@
-## Objetivos (WIP)
-El objetivo principal de nuestro proyecto es desarrollar una plataforma web y móvil accesible y robusta para la realización de ensayos PAES, orientada a estudiantes y docentes de la red de colegios SIP. Para lograrlo, nos proponemos:
+## Objetivos
+El objetivo principal de nuestro proyecto es desarrollar una plataforma web y móvil accesible y robusta para la realización de ensayos PAES, orientada a estudiantes y docentes de la red de colegios SIP. Para lograrlo, proponemos:
 * Diseñar un sistema de gestión de contenido que permita a los docentes crear y administrar ensayos y preguntas de manera simple e intuitiva.
 * Facilitar el seguimiento del progreso de los estudiantes, mediante herramientas que ayuden a los docentes a monitorear el desempeño académico a lo largo del tiempo.
 * Integrar la plataforma con los sistemas institucionales existentes, como Google Workspace y otras APIs utilizadas por la red, para permitir una gestión eficiente de usuarios, autenticación y análisis de datos.
