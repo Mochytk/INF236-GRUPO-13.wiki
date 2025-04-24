@@ -9,5 +9,5 @@ Los elementos trabajados son los siguientes:
 ## Modelo de Dominio
 * [Modelo de Dominio](Modelo-de-Dominio)
 
-## Diagrama de Secuencia
-* [Diagrama de Secuencia](Diagrama-de-Secuencia)
+## Diagramas de Secuencia
+* [Diagramas de Secuencia](Diagramas-de-Secuencia)
