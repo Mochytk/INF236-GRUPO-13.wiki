@@ -8,17 +8,6 @@ El objetivo principal de nuestro proyecto es desarrollar una plataforma web y m�
 Para verificar que los objetivos han sido alcanzados, se establecerán los siguientes criterios medibles:
 
 * En relación al objetivo i.: El docente deberá tener autonomía en la creación y administración de ensayos y/o preguntas sin necesidad de acudir al equipo de soporte.
-* En relación al objetivo ii.: Se permite la visualización efectiva de reportes de desempeño con informes por alumno, curso y colegio, accesibles desde la cuenta del docente y/o visualizador de reportes (no son lo mismo?) entregando información útil y accesible sobre el rendimiento estudiantil.
-* En relación al objetivo iii.: Autenticación exitosa y automática de los usuarios mediante el login de Google (difícil ah?) y asociación correcta con sus datos institucionales sin crear duplicaciones ni errores. Por otro lado, las API's de extracción de datos deben consultar y obtener información correctamente para consolidar los resultados en un análisis posterior.
+* En relación al objetivo ii.: Se permite la visualización efectiva de reportes de desempeño con informes por alumno, curso y colegio, accesibles desde la cuenta del docente y/o visualizador de reportes entregando información útil y accesible sobre el rendimiento estudiantil.
+* En relación al objetivo iii.: Autenticación exitosa y automática de los usuarios mediante un 'login' y asociación correcta con sus datos institucionales sin crear duplicaciones ni errores. Por otro lado, las API's de extracción de datos deben consultar y obtener información correctamente para consolidar los resultados en un análisis posterior.
 * En relación al objetivo iv.: La interfaz funciona sin errores críticos, asegurando que todos los usuarios, según su perfil, puedan acceder y usar la plataforma correctamente.
-
-
-
-
-
-## Criterios de Éxito (**VIEJO**)
-* Acceso a ensayos sin dificultades técnicas los cuales pueden ser completados por los estudiantes en una interfaz intuitiva y funcional.
-* La completa operación en conjunto con los dispositivos y sistemas que utilizan la red de colegios SIP, permitiendo la autenticación y gestión de usuarios sin inconvenientes.
-* Creación y administración de ensayos de forma autónoma sin necesidad de soporte técnico.
-* Generación de reportes automáticos sobre el desempeño de los alumnos, además de poder ser visualizados por los profesores.
-* Intregración de API's de extracción y análisis de datos.
