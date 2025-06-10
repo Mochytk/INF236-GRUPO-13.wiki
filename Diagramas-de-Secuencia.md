@@ -1,8 +1,8 @@
 ## Diagrama de secuencia de HU001
-![001 (1)](https://github.com/user-attachments/assets/741b4fbd-9711-44f9-820a-c47f864d0481)
+![001 (2)](https://github.com/user-attachments/assets/922e1056-9e33-41f4-b56d-37510a9a0920)
 
 ## Diagrama de secuencia de HU002
-![002 (1)](https://github.com/user-attachments/assets/0ad0f865-014d-422c-9b3c-678ab858fe85)
+![002 (2)](https://github.com/user-attachments/assets/1efddd14-5757-418a-9785-e11e96c3fe02)
 
 ## Diagrama de secuencia de HU003
-![003 (1)](https://github.com/user-attachments/assets/add251ab-9d85-4ea3-8312-68a9ee5d9f56)
+![003 (2)](https://github.com/user-attachments/assets/054754a9-de20-459f-a480-895658735899)
