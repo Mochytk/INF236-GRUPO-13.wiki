@@ -5,6 +5,6 @@
 - Ver resultados: Una vez realizada la prueba, cuando el alumno oprime el botón de finalizar le aparecerá automáticamente el puntaje obtenido, resolviendo directamente la HU002 relacionada a esto.
 
 ## Funcionalidades asociadas a cada HU
-![image](https://github.com/user-attachments/assets/9b24b31c-aafb-4e86-af27-6babb7e1e653)
+![image](https://github.com/user-attachments/assets/b07c7e3c-23af-46c6-aa57-ec795e882203)
 
 ## ¿Fue un éxito el proyecto?
